@@ -31,9 +31,9 @@ export default function Navbar(props) {
             <ul className="navbar-nav me-auto mb-2 mb-lg-0">
               <li className="nav-item">
                 <Link
-                  className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}
-                  aria-current={location.pathname === '/' ? 'page' : undefined}
-                  to="/"
+                  className={`nav-link ${location.pathname === '#' ? 'active' : ''}`}
+                  aria-current={location.pathname === '#' ? 'page' : undefined}
+                  to="#"
                 >
                   Home
                 </Link>
